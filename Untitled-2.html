@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>الموقع الرسمي — مدرسة المشير أحمد إسماعيل</title>
+<link rel="stylesheet" href="style.css">
+
+  <link rel="stylesheet" href="Style.css">
+
+  <!-- خط عربي -->
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+
+      <div class="brand">
+        <img src="445192117_421425853999024_3400297646719781896_n.jpg" alt="">
+        <div>
+          <h1>الموقع الرسمى لمدرسة المشير أحمد إسماعيل</h1>
+          <p>الثانويه العسكريه - أسيوط</p>
+        </div>
+      </div>
+
+      <nav aria-label="القائمة الرئيسية">
+        <ul>
+          <li><a href="#home">الصفحه الرئيسيه</a></li>
+          <li><a href="#about">تعريف بالموقع</a></li>
+          <li><a href="#achievements">انجازات المدرسه</a></li>
+          <li><a href="M.HTML">اتصل بنا</a></li>
+        </ul>
+      </nav>
+
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container">
+      <div class="hero-card">
+        <h2>مدرستنا — المشير أحمد إسماعيل</h2>
+        <p>مرحبا بكم في الموقع الرسمي لمدرسة المشير أحمد إسماعيل.</p>
+      </div>
+    </div>
+  </section>
+
+  <main class="container" id="home">
+
+    <section style="margin-bottom:20px">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px">
+        <h2 style="margin:0;font-size:20px">مدرستنا</h2>
+        <a href="#about" style="text-decoration:none;color:var(--muted)">المزيد ➜</a>
+      </div>
+
+      <div class="grid">
+
+        <article class="card">
+          <h3>التعليم الإلكتروني</h3>
+          <p>روابط ودروس ومواد إلكترونية.</p>
+        </article>
+
+        <article class="card">
+          <h3>نماذج الامتحانات</h3>
+          <p>نماذج الوزارة الثانوية العامة.</p>
+        </article>
+
+        <article class="card">
+          <h3>انجازات المدرسة</h3>
+          <p>أنشطة ومسابقات.</p>
+        </article>
+
+        <article class="card">
+          <h3>روابط مفيدة</h3>
+          <p>وصول سريع لمواقع التعليم.</p>
+        </article>
+
+        <article class="card">
+          <h3>الأنشطة الثقافية</h3>
+          <p>فعاليات طلابية.</p>
+        </article>
+
+        <article class="card">
+          <h3>اتصل بنا</h3>
+          <p>أرقام ووسائل تواصل.</p>
+        </article>
+
+      </div>
+    </section>
+
+    <section id="about" style="margin-bottom:26px">
+      <h2 style="margin-bottom:12px">معرض الروابط والصور</h2>
+
+      <div class="gallery">
+        <div class="thumb"><img src="https://via.placeholder.com/400x300?text=زيارة+موقع+التربية"></div>
+        <div class="thumb"><img src="https://via.placeholder.com/400x300?text=نماذج+امتحانات"></div>
+        <div class="thumb"><img src="https://via.placeholder.com/400x300?text=التعليم+الالكترونى"></div>
+        <div class="thumb"><img src="https://via.placeholder.com/400x300?text=صفحتنا+علي+الفيسبوك"></div>
+      </div>
+    </section>
+
+    <section id="achievements" style="margin-bottom:30px">
+      <h2 style="margin-bottom:10px">روابط سريعة</h2>
+      <div class="links-list">
+        <a href="https://moe.gov.eg/" target="_blank">موقع التربية والتعليم</a>
+        <a href="#">نماذج امتحانات الوزارة</a>
+        <a href="https://ellibrary.moe.gov.eg/" target="_blank">المكتبة الإلكترونية</a>
+        <a href="https://www.facebook.com/Almushirassiut" target="_blank">صفحتنا على فيسبوك</a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer id="contact">
+    <div class="container footer-inner">
+      <div>
+        <h3 style="margin:0 0 6px">شكرا لكم على الزيارة</h3>
+        <p style="margin:0;color:rgba(255,255,255,0.9)">المشير أحمد إسماعيل 2017</p>
+      </div>
+
+      <div style="text-align:left">
+        <div class="phone">٠٨٨ ٢٣٣٢٤٧٩</div>
+        <div style="font-size:13px;margin-top:6px;color:rgba(255,255,255,0.9)">أسيوط — ثانويه عسكريه</div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.querySelectorAll('a[href^="#"]').forEach(a=>{
+      a.addEventListener('click', e=>{
+        const target = document.querySelector(a.getAttribute('href'));
+        if(target){ e.preventDefault(); target.scrollIntoView({behavior:'smooth', block:'start'}); }
+      });
+    });
+  </script>
+
+</body>
+</html>
